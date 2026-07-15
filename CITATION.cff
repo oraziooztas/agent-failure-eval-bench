@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these disclosed examples or the evaluation design, cite this artifact."
+title: "Agent Failure Eval Bench"
+type: software
+version: "0.1.0-rc1"
+authors:
+  - family-names: Oztas
+    given-names: Orazio
+abstract: >-
+  A compact coding-agent evaluation artifact with executable examples, hidden-check
+  design, trace-level failure taxonomy and intent-to-treat outcome reporting.
+license: MIT

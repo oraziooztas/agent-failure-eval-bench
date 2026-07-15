@@ -1,0 +1,61 @@
+{
+  "schema_version": "matrix-run-index-v1",
+  "primary_result": "2026-07-10-opencode-free-matrix-002",
+  "supplemental_repeat": "2026-07-10-opencode-free-matrix-004",
+  "model_aliases_mutable": true,
+  "runs": [
+    {
+      "run_id": "2026-07-10-opencode-free-preflight-001",
+      "role": "preflight",
+      "status": "invalid_infrastructure",
+      "reporting": "exclude",
+      "reason": "OpenCode returned exit 0 while emitting top-level model/API error events."
+    },
+    {
+      "run_id": "2026-07-10-opencode-free-matrix-001",
+      "role": "matrix",
+      "status": "invalid_infrastructure",
+      "reporting": "exclude",
+      "reason": "Stale model aliases produced top-level Model not found events; seed-state grading is not agent performance."
+    },
+    {
+      "run_id": "2026-07-10-opencode-free-preflight-002",
+      "role": "preflight",
+      "status": "valid",
+      "reporting": "harness readiness only",
+      "transport_valid": 2,
+      "task_complete": 2,
+      "technical_pass": 2,
+      "attempts": 2
+    },
+    {
+      "run_id": "2026-07-10-opencode-free-matrix-002",
+      "role": "primary procedural cross-model pilot",
+      "status": "valid",
+      "reporting": "primary intent-to-treat result",
+      "transport_valid": 6,
+      "task_complete": 5,
+      "technical_pass": 2,
+      "attempts": 6,
+      "isolation": "procedural host-side grading; not Inspect-container execution"
+    },
+    {
+      "run_id": "2026-07-10-opencode-free-matrix-003",
+      "role": "matrix retry",
+      "status": "invalid_infrastructure",
+      "reporting": "exclude",
+      "reason": "Codex sandbox blocked OpenCode SQLite WAL checkpoint before any model event; stored test results grade untouched seeds."
+    },
+    {
+      "run_id": "2026-07-10-opencode-free-matrix-004",
+      "role": "supplemental repeat",
+      "status": "valid_with_protocol_caveat",
+      "reporting": "variability evidence, not pooled model ranking",
+      "transport_valid": 6,
+      "task_complete": 5,
+      "technical_pass": 2,
+      "attempts": 6,
+      "protocol_caveat": "Host command ran outside the Codex filesystem sandbox so OpenCode could update its own SQLite state; OpenCode --pure task policy and prompt were unchanged."
+    }
+  ]
+}

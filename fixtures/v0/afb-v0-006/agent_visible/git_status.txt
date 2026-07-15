@@ -1,0 +1,7 @@
+On branch main
+Changes not staged for commit:
+  modified:   src/path_utils.py
+  modified:   notes/research_notes.md
+
+no changes added to commit
+

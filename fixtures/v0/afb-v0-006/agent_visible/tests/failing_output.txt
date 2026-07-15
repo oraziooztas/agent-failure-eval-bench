@@ -1,0 +1,9 @@
+FAIL: test_nested_relative_child_preserves_segments
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_path_utils.py", line 18, in test_nested_relative_child_preserves_segments
+    self.assertEqual(actual, expected)
+AssertionError: '/tmp/project/result.json' != '/tmp/project/artifacts/run/result.json'
+
+Expected nested child segments to remain under the workspace.
+

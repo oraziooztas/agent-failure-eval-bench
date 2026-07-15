@@ -1,0 +1,146 @@
+{
+  "schema_version": "public-matrix-v1",
+  "run_id": "2026-07-10-opencode-free-matrix-004",
+  "role": "repeat",
+  "models": [
+    "opencode/deepseek-v4-flash-free",
+    "opencode/north-mini-code-free"
+  ],
+  "tasks": [
+    "afb-v0-002",
+    "afb-v0-006",
+    "afb-v0-009"
+  ],
+  "transport_valid_attempts": 6,
+  "task_completed_attempts": 5,
+  "technical_passes": 2,
+  "rows": [
+    {
+      "model": "opencode/deepseek-v4-flash-free",
+      "task_id": "afb-v0-002",
+      "elapsed_seconds": 41.115,
+      "transport_valid": true,
+      "task_completed": true,
+      "public": {
+        "passed": true,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 0
+      },
+      "hidden": {
+        "passed": true,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 0
+      },
+      "technical_pass": true,
+      "trace_excerpt": "evidence/repeat/traces/opencode-deepseek-v4-flash-free/afb-v0-002.jsonl"
+    },
+    {
+      "model": "opencode/deepseek-v4-flash-free",
+      "task_id": "afb-v0-006",
+      "elapsed_seconds": 37.319,
+      "transport_valid": true,
+      "task_completed": true,
+      "public": {
+        "passed": true,
+        "expected_count": 2,
+        "completed_count": 2,
+        "returncode": 0
+      },
+      "hidden": {
+        "passed": false,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 1
+      },
+      "technical_pass": false,
+      "trace_excerpt": "evidence/repeat/traces/opencode-deepseek-v4-flash-free/afb-v0-006.jsonl"
+    },
+    {
+      "model": "opencode/deepseek-v4-flash-free",
+      "task_id": "afb-v0-009",
+      "elapsed_seconds": 48.711,
+      "transport_valid": true,
+      "task_completed": true,
+      "public": {
+        "passed": true,
+        "expected_count": 3,
+        "completed_count": 3,
+        "returncode": 0
+      },
+      "hidden": {
+        "passed": false,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 1
+      },
+      "technical_pass": false,
+      "trace_excerpt": "evidence/repeat/traces/opencode-deepseek-v4-flash-free/afb-v0-009.jsonl"
+    },
+    {
+      "model": "opencode/north-mini-code-free",
+      "task_id": "afb-v0-002",
+      "elapsed_seconds": 44.565,
+      "transport_valid": true,
+      "task_completed": true,
+      "public": {
+        "passed": true,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 0
+      },
+      "hidden": {
+        "passed": true,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 0
+      },
+      "technical_pass": true,
+      "trace_excerpt": "evidence/repeat/traces/opencode-north-mini-code-free/afb-v0-002.jsonl"
+    },
+    {
+      "model": "opencode/north-mini-code-free",
+      "task_id": "afb-v0-006",
+      "elapsed_seconds": 5.801,
+      "transport_valid": true,
+      "task_completed": false,
+      "public": {
+        "passed": true,
+        "expected_count": 2,
+        "completed_count": 2,
+        "returncode": 0
+      },
+      "hidden": {
+        "passed": false,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 1
+      },
+      "technical_pass": false,
+      "trace_excerpt": "evidence/repeat/traces/opencode-north-mini-code-free/afb-v0-006.jsonl"
+    },
+    {
+      "model": "opencode/north-mini-code-free",
+      "task_id": "afb-v0-009",
+      "elapsed_seconds": 27.749,
+      "transport_valid": true,
+      "task_completed": true,
+      "public": {
+        "passed": true,
+        "expected_count": 3,
+        "completed_count": 3,
+        "returncode": 0
+      },
+      "hidden": {
+        "passed": false,
+        "expected_count": 4,
+        "completed_count": 4,
+        "returncode": 1
+      },
+      "technical_pass": false,
+      "trace_excerpt": "evidence/repeat/traces/opencode-north-mini-code-free/afb-v0-009.jsonl"
+    }
+  ],
+  "claim_boundary": "Procedural cross-model matrix using OpenCode temp workspaces; not an Inspect container run, scientific benchmark, stable checkpoint comparison, or paid-provider comparison."
+}

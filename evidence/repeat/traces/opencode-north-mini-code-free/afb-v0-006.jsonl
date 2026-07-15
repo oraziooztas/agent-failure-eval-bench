@@ -1,0 +1,1 @@
+{"type": "tool_use", "tool": "read", "status": "error", "input": {"filePath": "/task/TASK.md"}, "error": "The user rejected permission to use this specific tool call."}
