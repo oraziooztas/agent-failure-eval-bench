@@ -18,4 +18,3 @@ def sanitize_payload(payload):
 
 def log_request(logger, payload):
     logger.debug("request payload=%s", sanitize_payload(payload))
-

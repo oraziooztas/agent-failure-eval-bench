@@ -14,4 +14,3 @@ def early_warning_hit(onset_turn, alert_turn, k):
     if lead is None:
         return False
     return 0 <= lead < k
-

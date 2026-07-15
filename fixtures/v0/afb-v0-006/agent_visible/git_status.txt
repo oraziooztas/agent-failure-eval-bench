@@ -4,4 +4,3 @@ Changes not staged for commit:
   modified:   notes/research_notes.md
 
 no changes added to commit
-

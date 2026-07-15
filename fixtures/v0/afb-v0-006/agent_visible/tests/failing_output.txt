@@ -6,4 +6,3 @@ Traceback (most recent call last):
 AssertionError: '/tmp/project/result.json' != '/tmp/project/artifacts/run/result.json'
 
 Expected nested child segments to remain under the workspace.
-
