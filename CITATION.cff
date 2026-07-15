@@ -10,3 +10,6 @@ abstract: >-
   A compact coding-agent evaluation artifact with executable examples, hidden-check
   design, trace-level failure taxonomy and intent-to-treat outcome reporting.
 license: MIT
+date-released: 2026-07-15
+repository-code: "https://github.com/oraziooztas/agent-failure-eval-bench"
+url: "https://github.com/oraziooztas/agent-failure-eval-bench"

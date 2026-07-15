@@ -23,9 +23,11 @@ outcomes.
 
 ## Release boundary
 
-This candidate remains local. The public exporter omits hidden tests, raw grader output,
-session identifiers, absolute user paths and cache files. The three v0 fixtures become
-disclosed examples if the bundle ships. A new holdout must support future evaluation.
+This release candidate is public at
+`https://github.com/oraziooztas/agent-failure-eval-bench`. The public exporter omits
+hidden tests, raw grader output, session identifiers, absolute user paths and cache
+files. The three v0 fixtures are disclosed examples. Future unseen evaluation requires
+a new holdout.
 
 ## Known limitations
 
