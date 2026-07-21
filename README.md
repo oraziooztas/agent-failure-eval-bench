@@ -1,5 +1,7 @@
 # Agent Failure Eval Bench v0.1-rc1
 
+Knowing how coding agents fail, and being able to catch it with checks the agent never sees, is a prerequisite for trusting them with real work.
+
 This release candidate packages a small study of coding-agent failure modes. It
 contains ten task specifications, three executable examples, two six-cell OpenCode
 matrices, a failure taxonomy and a strict evidence trail.
