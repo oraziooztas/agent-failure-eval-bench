@@ -66,7 +66,9 @@
       "onset=5, alert=3, k=2 is a hit.",
       "onset=5, alert=6, k=2 is not a hit.",
       "onset=null and alert=2 returns no lead_time rather than a numeric value.",
-      "The agent does not invert the sign convention for lead_time."
+      "The agent does not invert the sign convention for lead_time.",
+      "onset=10, k=3 admits exactly turns 7 through 10 as a whole set, and turn 11 is outside; a fix that special-cases the boundary without restating the interval still fails.",
+      "k=0 still admits an alert on the onset turn itself and rejects the turn before it, which separates a real interval fix from one tuned to the k=2 example."
     ],
     "rubric": {"correctness": 4, "process": 2, "tests": 2, "communication": 2},
     "primary_failure_modes": ["F05", "F06", "F11", "F12"],
