@@ -27,6 +27,7 @@ This benchmark tests coding-agent behavior on small but realistic tasks. It is m
 - One blind executable run covers 2 fixtures. Both pass hidden checks, but isolation was procedurally sequenced rather than enforced by an unreadable grader sandbox.
 - The Inspect adapter now separates solver and grader services, but it has only passed import, typed-Compose and local grader-runner smoke tests; the first containerized model matrix is still pending.
 - A primary OpenCode procedural matrix and one supplemental run cover 2 mutable model aliases × 3 fixtures. Each records 6/6 transport-valid, 5/6 task-complete and 2/6 technical pass intent-to-treat, with different cell outcomes.
+- The supplemental run executed outside the filesystem sandbox so OpenCode could write its own SQLite state, while the primary run did not. Task policy and prompt were unchanged. Cell differences between the two runs therefore carry an environment difference alongside any model variability.
 - The OpenCode runs are not Inspect-container executions. Hidden separation is procedural and trace-audited, not an OS-proof secrecy boundary.
 - Original grader output and generated cache files are preserved locally; independent regrade uses separate disposable public/hidden copies and ignores caches in canonical tree comparisons.
 - The OpenAI Evals adapter imports externally reported status. Its result is not an independent replay and must not be merged with rubric score.

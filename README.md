@@ -1,4 +1,4 @@
-# Agent Failure Eval Bench v0.1-rc1
+# Agent Failure Eval Bench v0.1.0-rc1
 
 Knowing how coding agents fail, and being able to catch it with checks the agent never sees, is a prerequisite for trusting them with real work.
 
@@ -41,11 +41,7 @@ cache files.
 The three executable fixtures are disclosed examples in this candidate, not unseen
 holdouts. Do not use this release to claim a model ranking or general failure rate.
 
-The local source project can build a redacted bundle with:
-
-```bash
-python3 scripts/export_public_release.py --output /path/to/new/output-directory
-```
-
-The exporter refuses to overwrite an existing directory and runs a private-path and
-session-ID scan before it writes the hash manifest.
+This bundle is produced by an exporter that ships with the private source workspace
+and is not part of the public release. It refuses to overwrite an existing
+directory and runs a private-path and session-ID scan before it writes the hash
+manifest.

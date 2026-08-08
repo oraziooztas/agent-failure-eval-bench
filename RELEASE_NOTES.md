@@ -1,4 +1,4 @@
-# Release notes: v0.1-rc1
+# Release notes: v0.1.0-rc1
 
 ## Included
 
